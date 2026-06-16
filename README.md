@@ -20,6 +20,7 @@ A full-stack web application to manage employee records.
 
 ## Project Structure
 
+```
 employee-management/
 ├── backend/
 │   ├── src/
@@ -40,6 +41,7 @@ employee-management/
 │   └── package.json
 └── database/
 └── schema.sql
+```
 
 ## Prerequisites
 
