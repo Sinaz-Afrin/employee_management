@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS employee_db;
+USE employee_db;
+
+CREATE TABLE IF NOT EXISTS employees (
+  employee_id INT AUTO_INCREMENT PRIMARY KEY,
+  name VARCHAR(100) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  department VARCHAR(100) NOT NULL,
+  salary DECIMAL(10, 2) NOT NULL CHECK (salary >= 0),
+  created_date TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
